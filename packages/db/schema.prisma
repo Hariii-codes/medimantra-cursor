@@ -1,0 +1,412 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+// User Management
+model User {
+  id        String   @id @default(cuid())
+  email     String   @unique
+  password  String?
+  firstName String
+  lastName  String
+  phone     String?
+  avatar    String?
+  role      UserRole @default(PATIENT)
+  isActive  Boolean  @default(true)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  // Relations
+  patient     Patient?
+  doctor      Doctor?
+  admin       Admin?
+  insurer     Insurer?
+  sessions    Session[]
+  notifications Notification[]
+  auditLogs   AuditLog[]
+
+  @@map("users")
+}
+
+model Session {
+  id        String   @id @default(cuid())
+  userId    String
+  token     String   @unique
+  expiresAt DateTime
+  createdAt DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("sessions")
+}
+
+// Patient Management
+model Patient {
+  id            String   @id @default(cuid())
+  userId        String   @unique
+  patientId     String   @unique // FHIR Patient ID
+  dateOfBirth   DateTime
+  gender        Gender
+  address       Json?    // FHIR Address
+  emergencyContact Json? // FHIR Contact
+  insuranceId   String?
+  isActive      Boolean  @default(true)
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+
+  // Relations
+  user              User                @relation(fields: [userId], references: [id], onDelete: Cascade)
+  insurance         Insurance?          @relation(fields: [insuranceId], references: [id])
+  medicalRecords    MedicalRecord[]
+  appointments      Appointment[]
+  carePlans         CarePlan[]
+  consents          Consent[]
+  healthQuest       HealthQuest[]
+  documents         Document[]
+  observations      Observation[]
+  medications       Medication[]
+  diagnosticReports DiagnosticReport[]
+  tasks             Task[]
+
+  @@map("patients")
+}
+
+// Healthcare Provider Management
+model Doctor {
+  id           String   @id @default(cuid())
+  userId       String   @unique
+  doctorId     String   @unique // FHIR Practitioner ID
+  licenseNumber String
+  specialization String
+  hospitalId   String?
+  isActive     Boolean  @default(true)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  // Relations
+  user         User          @relation(fields: [userId], references: [id], onDelete: Cascade)
+  hospital     Hospital?     @relation(fields: [hospitalId], references: [id])
+  appointments Appointment[]
+  carePlans    CarePlan[]
+
+  @@map("doctors")
+}
+
+model Hospital {
+  id          String   @id @default(cuid())
+  name        String
+  address     Json     // FHIR Address
+  phone       String?
+  email       String?
+  isActive    Boolean  @default(true)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  // Relations
+  doctors     Doctor[]
+  appointments Appointment[]
+
+  @@map("hospitals")
+}
+
+// Medical Records (FHIR Resources)
+model MedicalRecord {
+  id          String   @id @default(cuid())
+  patientId   String
+  fhirId      String   @unique // FHIR Resource ID
+  resourceType String  // Patient, Observation, etc.
+  resource    Json     // Full FHIR Resource
+  version     Int      @default(1)
+  isActive    Boolean  @default(true)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  patient Patient @relation(fields: [patientId], references: [id], onDelete: Cascade)
+
+  @@map("medical_records")
+}
+
+model Observation {
+  id          String   @id @default(cuid())
+  patientId   String
+  fhirId      String   @unique
+  category    String   // vital-signs, laboratory, etc.
+  code        String   // LOINC code
+  value       Json     // FHIR Quantity/CodeableConcept
+  effectiveDateTime DateTime
+  createdAt   DateTime @default(now())
+
+  patient Patient @relation(fields: [patientId], references: [id], onDelete: Cascade)
+
+  @@map("observations")
+}
+
+model Medication {
+  id          String   @id @default(cuid())
+  patientId   String
+  fhirId      String   @unique
+  medication  Json     // FHIR MedicationRequest
+  status      String   // active, completed, cancelled
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  patient Patient @relation(fields: [patientId], references: [id], onDelete: Cascade)
+
+  @@map("medications")
+}
+
+model DiagnosticReport {
+  id          String   @id @default(cuid())
+  patientId   String
+  fhirId      String   @unique
+  category    String
+  code        String   // LOINC code
+  result      Json     // FHIR DiagnosticReport
+  effectiveDateTime DateTime
+  createdAt   DateTime @default(now())
+
+  patient Patient @relation(fields: [patientId], references: [id], onDelete: Cascade)
+
+  @@map("diagnostic_reports")
+}
+
+// Care Plans and HealthQuest
+model CarePlan {
+  id          String   @id @default(cuid())
+  patientId   String
+  doctorId    String?
+  fhirId      String   @unique
+  title       String
+  description String?
+  status      String   // active, completed, cancelled
+  startDate   DateTime
+  endDate     DateTime?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  patient Patient @relation(fields: [patientId], references: [id], onDelete: Cascade)
+  doctor  Doctor? @relation(fields: [doctorId], references: [id])
+  tasks   Task[]
+
+  @@map("care_plans")
+}
+
+model Task {
+  id          String   @id @default(cuid())
+  carePlanId  String?
+  patientId   String
+  fhirId      String   @unique
+  title       String
+  description String?
+  status      TaskStatus @default(PENDING)
+  priority    String   @default("medium")
+  dueDate     DateTime?
+  completedAt DateTime?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  carePlan CarePlan? @relation(fields: [carePlanId], references: [id], onDelete: SetNull)
+  patient  Patient   @relation(fields: [patientId], references: [id], onDelete: Cascade)
+
+  @@map("tasks")
+}
+
+
+// HealthQuest Gamification
+model HealthQuest {
+  id          String   @id @default(cuid())
+  patientId   String
+  questType   String   // daily, weekly, monthly
+  title       String
+  description String
+  points      Int      @default(0)
+  isCompleted Boolean  @default(false)
+  completedAt DateTime?
+  createdAt   DateTime @default(now())
+
+  patient Patient @relation(fields: [patientId], references: [id], onDelete: Cascade)
+
+  @@map("health_quests")
+}
+
+// Consent Management
+model Consent {
+  id          String   @id @default(cuid())
+  patientId   String
+  purpose     String   // treatment, research, marketing
+  granted     Boolean  @default(false)
+  grantedAt   DateTime?
+  revokedAt   DateTime?
+  blockchainHash String? // SHA256 hash anchored to blockchain
+  qrCode      String?  // QR code for sharing
+  expiresAt   DateTime?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  patient Patient @relation(fields: [patientId], references: [id], onDelete: Cascade)
+
+  @@map("consents")
+}
+
+// Document Management
+model Document {
+  id          String   @id @default(cuid())
+  patientId   String
+  fileName    String
+  fileType    String
+  fileSize    Int
+  s3Key       String   @unique
+  sha256Hash  String   @unique
+  blockchainHash String? // Anchored to blockchain
+  category    String?  // AI-classified category
+  isActive    Boolean  @default(true)
+  createdAt   DateTime @default(now())
+
+  patient Patient @relation(fields: [patientId], references: [id], onDelete: Cascade)
+
+  @@map("documents")
+}
+
+// Appointment Management
+model Appointment {
+  id          String   @id @default(cuid())
+  patientId   String
+  doctorId    String?
+  hospitalId  String?
+  fhirId      String   @unique
+  startTime   DateTime
+  endTime     DateTime
+  status      AppointmentStatus @default(SCHEDULED)
+  reason      String?
+  notes       String?
+  telehealthLink String?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  patient  Patient  @relation(fields: [patientId], references: [id], onDelete: Cascade)
+  doctor   Doctor?  @relation(fields: [doctorId], references: [id])
+  hospital Hospital? @relation(fields: [hospitalId], references: [id])
+
+  @@map("appointments")
+}
+
+// Insurance Management
+model Insurance {
+  id          String   @id @default(cuid())
+  name        String
+  planType    String
+  coverage    Json     // Coverage details
+  isActive    Boolean  @default(true)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  patients Patient[]
+
+  @@map("insurance")
+}
+
+model Insurer {
+  id        String   @id @default(cuid())
+  userId    String   @unique
+  company   String
+  isActive  Boolean  @default(true)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("insurers")
+}
+
+// Admin Management
+model Admin {
+  id        String   @id @default(cuid())
+  userId    String   @unique
+  level     AdminLevel @default(HOSPITAL)
+  isActive  Boolean  @default(true)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("admins")
+}
+
+// Notifications
+model Notification {
+  id        String   @id @default(cuid())
+  userId    String
+  title     String
+  message   String
+  type      String   // info, warning, error, success
+  isRead    Boolean  @default(false)
+  createdAt DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("notifications")
+}
+
+// Audit Logging
+model AuditLog {
+  id        String   @id @default(cuid())
+  userId    String?
+  action    String
+  resource  String
+  resourceId String?
+  details   Json?
+  ipAddress String?
+  userAgent String?
+  createdAt DateTime @default(now())
+
+  user User? @relation(fields: [userId], references: [id], onDelete: SetNull)
+
+  @@map("audit_logs")
+}
+
+// Enums
+enum UserRole {
+  PATIENT
+  DOCTOR
+  HOSPITAL_ADMIN
+  GLOBAL_ADMIN
+  INSURER
+  SYSTEM_ADMIN
+}
+
+enum Gender {
+  MALE
+  FEMALE
+  OTHER
+  UNKNOWN
+}
+
+enum TaskStatus {
+  PENDING
+  IN_PROGRESS
+  COMPLETED
+  CANCELLED
+}
+
+enum AppointmentStatus {
+  SCHEDULED
+  CONFIRMED
+  IN_PROGRESS
+  COMPLETED
+  CANCELLED
+  NO_SHOW
+}
+
+enum AdminLevel {
+  HOSPITAL
+  GLOBAL
+  SYSTEM
+}

@@ -1,0 +1,35 @@
+{
+  "name": "medimantra",
+  "version": "1.0.0",
+  "description": "Global enterprise-ready healthcare platform with FHIR, blockchain, and AI integration",
+  "private": true,
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "test": "turbo run test",
+    "lint": "turbo run lint",
+    "type-check": "turbo run type-check",
+    "clean": "turbo run clean",
+    "db:generate": "cd packages/db && pnpm prisma generate",
+    "db:push": "cd packages/db && pnpm prisma db push",
+    "db:migrate": "cd packages/db && pnpm prisma migrate dev",
+    "db:seed": "cd packages/db && pnpm prisma db seed",
+    "contracts:compile": "cd packages/smart-contracts && pnpm hardhat compile",
+    "contracts:deploy": "cd packages/smart-contracts && pnpm hardhat run scripts/deploy.ts",
+    "docker:up": "docker-compose up --build",
+    "docker:down": "docker-compose down"
+  },
+  "devDependencies": {
+    "@turbo/gen": "^1.10.12",
+    "turbo": "^1.10.12",
+    "typescript": "^5.2.2",
+    "@types/node": "^20.8.0",
+    "prettier": "^3.0.3",
+    "eslint": "^8.51.0"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=8.0.0"
+  },
+  "packageManager": "pnpm@8.10.0"
+}

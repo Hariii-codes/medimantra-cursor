@@ -1,0 +1,982 @@
+2025-10-20T15:46:22.732305Z  WARN build:resolve_lockfile: turborepo_repository::package_graph::builder: Issues occurred when constructing package graph. Turbo will function, but some features may not be available: could not resolve workspaces: Unable to convert to yaml: missing field `importers`
+2025-10-20T15:46:22.746317Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies\\.turbo-cookie"), AnchoredSystemPathBuf(".turbo\\cookies\\1.cookie"), AnchoredSystemPathBuf(".turbo"), AnchoredSystemPathBuf(".turbo\\cookies"), AnchoredSystemPathBuf("node_modules")}
+2025-10-20T15:46:22.746813Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T15:46:22.757187Z  WARN daemon_server: turborepo_lib::commands::daemon: daemon already running
+2025-10-20T15:46:22.781828Z  WARN build:resolve_lockfile: turborepo_repository::package_graph::builder: Issues occurred when constructing package graph. Turbo will function, but some features may not be available: could not resolve workspaces: Unable to convert to yaml: missing field `importers`
+2025-10-20T15:46:23.342667Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T15:46:23.342707Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T15:48:01.255991Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("pnpm-workspace.yaml")}
+2025-10-20T15:48:01.258265Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T15:48:01.751960Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("")}
+2025-10-20T15:48:01.751985Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({}))
+2025-10-20T15:48:57.248516Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T15:48:57.248614Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T15:48:58.335881Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(""), AnchoredSystemPathBuf("_tmp_11784_d5ff4cf9f949a1c4ffa064211d1058ac")}
+2025-10-20T15:48:58.335921Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T15:48:58.838906Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T15:48:58.838955Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T15:48:58.939392Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T15:48:58.939694Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T15:49:03.140816Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies\\2.cookie")}
+2025-10-20T15:49:03.140847Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T15:49:37.637802Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("pnpm-lock.yaml")}
+2025-10-20T15:49:37.637841Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T15:49:37.935330Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("")}
+2025-10-20T15:49:37.935351Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({}))
+2025-10-20T15:49:41.541444Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(""), AnchoredSystemPathBuf(".turbo\\cookies"), AnchoredSystemPathBuf("_tmp_7056_b41af5ae5649f1d161ede9d779c78972")}
+2025-10-20T15:49:41.541475Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T15:50:17.641359Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("pnpm-workspace.yaml")}
+2025-10-20T15:50:17.641391Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T15:50:33.341544Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("_tmp_12352_930f6983b4decf222a2aad9f3bfdecf8")}
+2025-10-20T15:50:33.341648Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T15:50:33.445541Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("_tmp_12352_930f6983b4decf222a2aad9f3bfdecf8"), AnchoredSystemPathBuf("")}
+2025-10-20T15:50:33.445587Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T15:51:59.342756Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("node_modules")}
+2025-10-20T15:51:59.342800Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T15:52:11.743540Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("node_modules")}
+2025-10-20T15:52:11.743575Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T15:52:19.647626Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T15:52:19.647661Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T16:44:09.282346Z  WARN daemon_server: turborepo_lib::commands::daemon: daemon already running
+2025-10-20T16:44:09.457658Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies\\.turbo-cookie"), AnchoredSystemPathBuf(".turbo\\cookies"), AnchoredSystemPathBuf(".turbo\\cookies\\1.cookie")}
+2025-10-20T16:44:09.457713Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T16:44:09.556056Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo")}
+2025-10-20T16:44:09.556153Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T16:44:09.948283Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T16:44:09.948309Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T16:44:18.835844Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web-frontend")}
+2025-10-20T16:44:18.835895Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/web-frontend"), path: AnchoredSystemPathBuf("apps\\web-frontend") }}))
+2025-10-20T16:44:23.936140Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node")}
+2025-10-20T16:44:23.936742Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T16:44:24.835945Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\fhir-adapter")}
+2025-10-20T16:44:24.835987Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/fhir-adapter"), path: AnchoredSystemPathBuf("packages\\fhir-adapter") }}))
+2025-10-20T16:46:36.333058Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(""), AnchoredSystemPathBuf("_tmp_1812_ac3c9fea4305897c6ba56c52944c99ba")}
+2025-10-20T16:46:36.333093Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T16:46:47.237735Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\fhir-adapter\\node_modules"), AnchoredSystemPathBuf("packages\\smart-contracts\\node_modules"), AnchoredSystemPathBuf("packages\\api\\node_modules"), AnchoredSystemPathBuf("apps\\web-frontend\\node_modules"), AnchoredSystemPathBuf("apps\\clinic-node\\node_modules"), AnchoredSystemPathBuf("packages\\db\\node_modules")}
+2025-10-20T16:46:47.237790Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/fhir-adapter"), path: AnchoredSystemPathBuf("packages\\fhir-adapter") }, WorkspacePackage { name: Other("@medimantra/smart-contracts"), path: AnchoredSystemPathBuf("packages\\smart-contracts") }, WorkspacePackage { name: Other("@medimantra/api"), path: AnchoredSystemPathBuf("packages\\api") }, WorkspacePackage { name: Other("@medimantra/web-frontend"), path: AnchoredSystemPathBuf("apps\\web-frontend") }, WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }, WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T16:46:47.237853Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T16:46:47.324149Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T16:46:47.324263Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T16:46:47.334804Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\smart-contracts\\node_modules"), AnchoredSystemPathBuf("apps\\web-frontend\\node_modules"), AnchoredSystemPathBuf("packages\\api\\node_modules"), AnchoredSystemPathBuf("packages\\fhir-adapter\\node_modules"), AnchoredSystemPathBuf("packages\\db\\node_modules")}
+2025-10-20T16:46:47.334838Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/api"), path: AnchoredSystemPathBuf("packages\\api") }, WorkspacePackage { name: Other("@medimantra/fhir-adapter"), path: AnchoredSystemPathBuf("packages\\fhir-adapter") }, WorkspacePackage { name: Other("@medimantra/web-frontend"), path: AnchoredSystemPathBuf("apps\\web-frontend") }, WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }, WorkspacePackage { name: Other("@medimantra/smart-contracts"), path: AnchoredSystemPathBuf("packages\\smart-contracts") }}))
+2025-10-20T16:46:47.335067Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T16:46:47.335131Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T16:46:47.335187Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T16:46:47.335223Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T16:46:47.335243Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T16:46:47.539286Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("node_modules")}
+2025-10-20T16:46:47.539330Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T16:47:51.045515Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("node_modules")}
+2025-10-20T16:47:51.045568Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T16:48:06.133035Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\db\\node_modules")}
+2025-10-20T16:48:06.133072Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }}))
+2025-10-20T16:48:06.133136Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T16:48:24.037654Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T16:48:24.037714Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T16:48:26.540161Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T16:48:26.540189Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T16:49:53.339407Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\db\\schema.prisma")}
+2025-10-20T16:49:53.339427Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }}))
+2025-10-20T16:53:31.737844Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T16:53:31.737884Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T16:53:31.846471Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T16:53:31.846494Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T16:53:33.745694Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T16:53:33.745935Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T16:58:39.951639Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T16:58:39.951905Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T16:58:40.142399Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T16:58:40.142562Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T16:58:42.137059Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T16:58:42.137085Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T17:00:08.743212Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\db\\schema.prisma")}
+2025-10-20T17:00:08.743300Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }}))
+2025-10-20T17:01:40.143491Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\db")}
+2025-10-20T17:01:40.143536Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }}))
+2025-10-20T17:01:40.143595Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T17:03:47.837136Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T17:03:47.837174Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T17:03:49.845268Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T17:03:49.845341Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T17:08:55.836618Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T17:08:55.837014Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T17:08:55.948840Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T17:08:55.948883Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T17:08:57.936037Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T17:08:57.936073Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T17:10:43.444364Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("_tmp_6256_8a7503a49ef31ba8b49f02eb89f49c10"), AnchoredSystemPathBuf("")}
+2025-10-20T17:10:43.444402Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T17:11:22.634442Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\db\\node_modules")}
+2025-10-20T17:11:22.634475Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }}))
+2025-10-20T17:11:22.645306Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T17:11:31.746463Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("node_modules")}
+2025-10-20T17:11:31.746500Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T17:11:32.836713Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\db\\node_modules")}
+2025-10-20T17:11:32.836751Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }}))
+2025-10-20T17:11:32.878959Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T17:11:32.937774Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\smart-contracts\\node_modules"), AnchoredSystemPathBuf("packages\\fhir-adapter\\node_modules"), AnchoredSystemPathBuf("packages\\db\\node_modules"), AnchoredSystemPathBuf("packages\\api\\node_modules"), AnchoredSystemPathBuf("apps\\web-frontend\\node_modules"), AnchoredSystemPathBuf("apps\\clinic-node\\node_modules")}
+2025-10-20T17:11:32.937809Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/api"), path: AnchoredSystemPathBuf("packages\\api") }, WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }, WorkspacePackage { name: Other("@medimantra/smart-contracts"), path: AnchoredSystemPathBuf("packages\\smart-contracts") }, WorkspacePackage { name: Other("@medimantra/fhir-adapter"), path: AnchoredSystemPathBuf("packages\\fhir-adapter") }, WorkspacePackage { name: Other("@medimantra/web-frontend"), path: AnchoredSystemPathBuf("apps\\web-frontend") }, WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T17:11:32.961256Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T17:11:32.961333Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T17:11:32.973736Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T17:11:32.973802Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T17:11:32.973852Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T17:11:32.973885Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T17:11:33.047748Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\smart-contracts\\node_modules")}
+2025-10-20T17:11:33.047805Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/smart-contracts"), path: AnchoredSystemPathBuf("packages\\smart-contracts") }}))
+2025-10-20T17:11:33.047883Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T17:11:33.139059Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("node_modules")}
+2025-10-20T17:11:33.139096Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T17:11:59.059206Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("node_modules"), AnchoredSystemPathBuf("pnpm-lock.yaml"), AnchoredSystemPathBuf("pnpm-lock.yaml.575352891"), AnchoredSystemPathBuf("")}
+2025-10-20T17:11:59.059244Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T17:11:59.652588Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\db\\package.json.1814308918"), AnchoredSystemPathBuf("packages\\db"), AnchoredSystemPathBuf("packages\\db\\package.json")}
+2025-10-20T17:11:59.652757Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }}))
+2025-10-20T17:12:05.239650Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(""), AnchoredSystemPathBuf("_tmp_7492_04599b8e0709c791e0df058d14776cbd")}
+2025-10-20T17:12:05.239681Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T17:12:49.988737Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node\\node_modules"), AnchoredSystemPathBuf("packages\\db\\node_modules")}
+2025-10-20T17:12:50.007985Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }, WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T17:12:50.010816Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T17:12:50.028983Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T17:12:50.051761Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\api\\node_modules"), AnchoredSystemPathBuf("packages\\fhir-adapter\\node_modules"), AnchoredSystemPathBuf("apps\\web-frontend\\node_modules"), AnchoredSystemPathBuf("packages\\db\\node_modules"), AnchoredSystemPathBuf("packages\\smart-contracts\\node_modules"), AnchoredSystemPathBuf("apps\\clinic-node\\node_modules")}
+2025-10-20T17:12:50.051844Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/smart-contracts"), path: AnchoredSystemPathBuf("packages\\smart-contracts") }, WorkspacePackage { name: Other("@medimantra/fhir-adapter"), path: AnchoredSystemPathBuf("packages\\fhir-adapter") }, WorkspacePackage { name: Other("@medimantra/api"), path: AnchoredSystemPathBuf("packages\\api") }, WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }, WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }, WorkspacePackage { name: Other("@medimantra/web-frontend"), path: AnchoredSystemPathBuf("apps\\web-frontend") }}))
+2025-10-20T17:12:50.052006Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T17:12:50.052057Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T17:12:50.054907Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T17:12:50.054992Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T17:12:50.055057Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T17:12:50.348018Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T17:12:50.354928Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("node_modules")}
+2025-10-20T17:12:50.354947Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T17:13:01.163307Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("node_modules"), AnchoredSystemPathBuf(""), AnchoredSystemPathBuf("pnpm-lock.yaml.2951826512"), AnchoredSystemPathBuf("pnpm-lock.yaml")}
+2025-10-20T17:13:01.163344Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T17:13:01.737184Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\db\\package.json.823635682"), AnchoredSystemPathBuf("packages\\db")}
+2025-10-20T17:13:01.737214Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }}))
+2025-10-20T17:13:01.892157Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\db"), AnchoredSystemPathBuf("packages\\db\\package.json"), AnchoredSystemPathBuf("packages\\db\\package.json.823635682")}
+2025-10-20T17:13:01.892191Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }}))
+2025-10-20T17:13:01.892246Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T17:14:03.947999Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T17:14:03.948032Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T17:14:06.041045Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T17:14:06.041068Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T17:18:19.644901Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\db\\migrations\\20251020171819_initial_schema"), AnchoredSystemPathBuf("packages\\db\\migrations\\20251020171819_initial_schema\\migration.sql"), AnchoredSystemPathBuf("packages\\db\\migrations"), AnchoredSystemPathBuf("packages\\db\\migrations\\migration_lock.toml")}
+2025-10-20T17:18:19.647038Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }}))
+2025-10-20T17:18:19.784375Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\db")}
+2025-10-20T17:18:19.784420Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }}))
+2025-10-20T17:18:19.784456Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T17:19:11.940174Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T17:19:11.940210Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T17:19:14.044726Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T17:19:14.044743Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T17:19:54.835908Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("_tmp_12996_026e6e3dbe57e6965feedaf85e88c6b0")}
+2025-10-20T17:19:54.835970Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T17:19:54.942087Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(""), AnchoredSystemPathBuf("_tmp_12996_026e6e3dbe57e6965feedaf85e88c6b0")}
+2025-10-20T17:19:54.942158Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T17:20:14.186228Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\api\\node_modules"), AnchoredSystemPathBuf("apps\\web-frontend\\node_modules"), AnchoredSystemPathBuf("apps\\clinic-node\\node_modules"), AnchoredSystemPathBuf("packages\\fhir-adapter\\node_modules")}
+2025-10-20T17:20:14.186279Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/web-frontend"), path: AnchoredSystemPathBuf("apps\\web-frontend") }, WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }, WorkspacePackage { name: Other("@medimantra/api"), path: AnchoredSystemPathBuf("packages\\api") }, WorkspacePackage { name: Other("@medimantra/fhir-adapter"), path: AnchoredSystemPathBuf("packages\\fhir-adapter") }}))
+2025-10-20T17:20:14.314634Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T17:20:14.314889Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T17:20:14.319769Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T17:20:14.319967Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T17:20:14.320425Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\db\\node_modules"), AnchoredSystemPathBuf("packages\\smart-contracts\\node_modules")}
+2025-10-20T17:20:14.320443Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/smart-contracts"), path: AnchoredSystemPathBuf("packages\\smart-contracts") }, WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }}))
+2025-10-20T17:20:14.320485Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T17:20:14.320510Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T17:20:14.450901Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("node_modules")}
+2025-10-20T17:20:14.450934Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T17:21:52.439684Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("node_modules")}
+2025-10-20T17:21:52.439736Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T17:23:53.442172Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies\\2.cookie")}
+2025-10-20T17:23:53.442327Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T17:23:53.835356Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies")}
+2025-10-20T17:23:53.835431Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T17:24:20.034264Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T17:24:20.034286Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T17:24:21.935689Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T17:24:21.936093Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T17:24:22.044428Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T17:24:22.044446Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T17:26:54.947123Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\db\\tsconfig.json"), AnchoredSystemPathBuf("packages\\db")}
+2025-10-20T17:26:54.948182Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }}))
+2025-10-20T17:29:27.925296Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T17:29:27.929126Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T17:29:28.334066Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T17:29:28.334094Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T17:29:28.634386Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\db\\index.js.map"), AnchoredSystemPathBuf("packages\\db"), AnchoredSystemPathBuf("packages\\db\\index.js")}
+2025-10-20T17:29:28.634427Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }}))
+2025-10-20T17:29:29.216064Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\db\\index.d.ts"), AnchoredSystemPathBuf("packages\\db\\seed.d.ts"), AnchoredSystemPathBuf("packages\\db\\seed.js"), AnchoredSystemPathBuf("packages\\db\\seed.js.map"), AnchoredSystemPathBuf("packages\\db\\seed.d.ts.map"), AnchoredSystemPathBuf("packages\\db"), AnchoredSystemPathBuf("packages\\db\\index.d.ts.map")}
+2025-10-20T17:29:29.216573Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }}))
+2025-10-20T17:29:29.216750Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T17:29:30.540873Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T17:29:30.540903Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T17:29:30.637758Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T17:29:30.637890Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T17:30:14.437091Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\db\\tsconfig.json")}
+2025-10-20T17:30:14.437119Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }}))
+2025-10-20T17:31:00.938776Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\db\\package.json")}
+2025-10-20T17:31:00.938825Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }}))
+2025-10-20T17:38:15.690924Z  WARN daemon_server: turborepo_lib::commands::daemon: daemon already running
+2025-10-20T17:38:15.812918Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies\\.turbo-cookie"), AnchoredSystemPathBuf(".turbo\\cookies\\1.cookie"), AnchoredSystemPathBuf(".turbo\\cookies")}
+2025-10-20T17:38:15.813905Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T17:38:15.911672Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo"), AnchoredSystemPathBuf(".turbo\\cookies")}
+2025-10-20T17:38:15.911708Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T17:38:16.704811Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T17:38:16.704847Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T17:38:16.810523Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T17:38:16.810554Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T17:38:27.014397Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\db\\index.js"), AnchoredSystemPathBuf("packages\\db\\index.js.map")}
+2025-10-20T17:38:27.014641Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }}))
+2025-10-20T17:38:27.109286Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\db\\index.d.ts"), AnchoredSystemPathBuf("packages\\db\\index.d.ts.map")}
+2025-10-20T17:38:27.109319Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }}))
+2025-10-20T17:38:27.109388Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T17:38:27.204184Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\db\\seed.js"), AnchoredSystemPathBuf("packages\\db\\seed.d.ts"), AnchoredSystemPathBuf("packages\\db\\seed.js.map"), AnchoredSystemPathBuf("packages\\db\\seed.d.ts.map")}
+2025-10-20T17:38:27.204221Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }}))
+2025-10-20T17:38:27.303026Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T17:39:42.546590Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T17:39:42.551597Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T17:39:43.901883Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T17:39:43.901921Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T17:39:46.514603Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T17:39:46.514825Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T17:39:53.917116Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T17:39:53.917146Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T17:39:54.509615Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T17:39:54.509635Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T17:39:55.009132Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T17:39:55.009147Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T17:39:56.409728Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T17:39:56.409833Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T17:42:37.306655Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web-frontend\\next.config.js")}
+2025-10-20T17:42:37.309046Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/web-frontend"), path: AnchoredSystemPathBuf("apps\\web-frontend") }}))
+2025-10-20T17:42:37.410937Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web-frontend\\next.config.js")}
+2025-10-20T17:42:37.410965Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/web-frontend"), path: AnchoredSystemPathBuf("apps\\web-frontend") }}))
+2025-10-20T17:42:37.411116Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T17:42:59.611372Z  WARN daemon_server: turborepo_lib::commands::daemon: daemon already running
+2025-10-20T17:42:59.651368Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies"), AnchoredSystemPathBuf(".turbo\\cookies\\.turbo-cookie"), AnchoredSystemPathBuf(".turbo\\cookies\\1.cookie")}
+2025-10-20T17:42:59.651736Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T17:42:59.771974Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo")}
+2025-10-20T17:42:59.772016Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T17:43:00.376844Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T17:43:00.376891Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T17:43:11.953749Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web-frontend\\next-env.d.ts")}
+2025-10-20T17:43:11.953809Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/web-frontend"), path: AnchoredSystemPathBuf("apps\\web-frontend") }}))
+2025-10-20T17:43:12.051498Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web-frontend")}
+2025-10-20T17:43:12.051527Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/web-frontend"), path: AnchoredSystemPathBuf("apps\\web-frontend") }}))
+2025-10-20T17:43:12.051615Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T17:43:14.165508Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\db\\index.js"), AnchoredSystemPathBuf("packages\\db\\index.js.map")}
+2025-10-20T17:43:14.165565Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }}))
+2025-10-20T17:43:14.253423Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\db\\index.d.ts.map")}
+2025-10-20T17:43:14.253505Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }}))
+2025-10-20T17:43:14.344416Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T17:43:14.365973Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\db\\index.d.ts.map"), AnchoredSystemPathBuf("packages\\db\\index.d.ts")}
+2025-10-20T17:43:14.366066Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }}))
+2025-10-20T17:43:14.366123Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T17:43:14.461031Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\db\\seed.d.ts.map"), AnchoredSystemPathBuf("packages\\db\\seed.js"), AnchoredSystemPathBuf("packages\\db\\seed.js.map"), AnchoredSystemPathBuf("packages\\db\\seed.d.ts")}
+2025-10-20T17:43:14.461130Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }}))
+2025-10-20T17:43:14.565169Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T17:44:54.980551Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T17:44:54.993238Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T17:44:58.897677Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T17:44:58.900688Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T17:49:59.887982Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T17:49:59.892513Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T17:50:00.859626Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node\\src\\controllers\\medical-record-controller.ts")}
+2025-10-20T17:50:00.860968Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T17:50:00.953634Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node\\src\\controllers\\medical-record-controller.ts")}
+2025-10-20T17:50:00.953673Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T17:50:00.953760Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T17:50:01.952119Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T17:50:01.953628Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T17:50:02.061336Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T17:50:02.061377Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T17:50:46.667398Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node\\src\\controllers\\medical-record-controller.ts")}
+2025-10-20T17:50:46.667450Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T17:51:31.665341Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node\\src\\controllers\\patient-controller.ts")}
+2025-10-20T17:51:31.665379Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T17:53:56.755638Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node\\src\\database\\database-manager.ts")}
+2025-10-20T17:53:56.755767Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T17:54:41.707341Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies\\.turbo-cookie"), AnchoredSystemPathBuf(".turbo\\cookies\\1.cookie"), AnchoredSystemPathBuf(".turbo\\cookies")}
+2025-10-20T17:54:41.707416Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T17:54:41.717163Z  WARN daemon_server: turborepo_lib::commands::daemon: daemon already running
+2025-10-20T17:54:41.800556Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies"), AnchoredSystemPathBuf(".turbo")}
+2025-10-20T17:54:41.800595Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T17:54:42.317308Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T17:54:42.317383Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T17:54:52.694656Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\db\\index.js.map"), AnchoredSystemPathBuf("packages\\db\\index.js")}
+2025-10-20T17:54:52.694966Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }}))
+2025-10-20T17:54:52.801270Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\db\\index.d.ts.map"), AnchoredSystemPathBuf("packages\\db\\index.d.ts")}
+2025-10-20T17:54:52.801319Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }}))
+2025-10-20T17:54:52.824922Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T17:54:52.895033Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\db\\seed.js"), AnchoredSystemPathBuf("packages\\db\\seed.js.map"), AnchoredSystemPathBuf("packages\\db\\seed.d.ts.map"), AnchoredSystemPathBuf("packages\\db\\seed.d.ts")}
+2025-10-20T17:54:52.895066Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }}))
+2025-10-20T17:54:53.131409Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T17:55:07.996993Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T17:55:07.997038Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T17:55:11.594510Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T17:55:11.594542Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T18:31:38.355072Z  WARN daemon_server: turborepo_lib::commands::daemon: daemon already running
+2025-10-20T18:31:38.588128Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies\\.turbo-cookie"), AnchoredSystemPathBuf(".turbo\\cookies\\1.cookie"), AnchoredSystemPathBuf(".turbo\\cookies")}
+2025-10-20T18:31:38.588691Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T18:31:38.693575Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo")}
+2025-10-20T18:31:38.693600Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T18:31:38.808311Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\fhir-adapter"), AnchoredSystemPathBuf(".turbo\\cookies"), AnchoredSystemPathBuf(".turbo\\cookies\\4.cookie"), AnchoredSystemPathBuf(".turbo\\cookies\\2.cookie"), AnchoredSystemPathBuf(".turbo\\cookies\\3.cookie"), AnchoredSystemPathBuf("apps\\web-frontend"), AnchoredSystemPathBuf("apps\\web-frontend\\.turbo"), AnchoredSystemPathBuf("packages\\db\\.turbo"), AnchoredSystemPathBuf("packages\\fhir-adapter\\.turbo"), AnchoredSystemPathBuf("packages\\db")}
+2025-10-20T18:31:38.808593Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }, WorkspacePackage { name: Other("@medimantra/fhir-adapter"), path: AnchoredSystemPathBuf("packages\\fhir-adapter") }, WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }, WorkspacePackage { name: Other("@medimantra/web-frontend"), path: AnchoredSystemPathBuf("apps\\web-frontend") }}))
+2025-10-20T18:31:38.987346Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T18:31:38.987401Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T18:31:39.089911Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies")}
+2025-10-20T18:31:39.090752Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T18:31:57.388329Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\db\\index.js"), AnchoredSystemPathBuf("packages\\db\\index.js.map")}
+2025-10-20T18:31:57.388494Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }}))
+2025-10-20T18:31:57.388910Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T18:31:57.599508Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\db\\index.d.ts.map"), AnchoredSystemPathBuf("packages\\db\\index.d.ts")}
+2025-10-20T18:31:57.599581Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }}))
+2025-10-20T18:31:57.986528Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T18:31:57.987051Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\db\\seed.d.ts"), AnchoredSystemPathBuf("packages\\db\\seed.js.map"), AnchoredSystemPathBuf("packages\\db\\seed.js"), AnchoredSystemPathBuf("packages\\db\\seed.d.ts.map")}
+2025-10-20T18:31:57.987072Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }}))
+2025-10-20T18:31:57.987152Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T18:31:58.190878Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies\\5.cookie"), AnchoredSystemPathBuf(".turbo\\cookies\\6.cookie"), AnchoredSystemPathBuf("packages\\api\\.turbo"), AnchoredSystemPathBuf(".turbo\\cookies")}
+2025-10-20T18:31:58.190932Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/api"), path: AnchoredSystemPathBuf("packages\\api") }, WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T18:31:58.306731Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\api\\.turbo"), AnchoredSystemPathBuf("packages\\api")}
+2025-10-20T18:31:58.306979Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/api"), path: AnchoredSystemPathBuf("packages\\api") }}))
+2025-10-20T18:31:58.307208Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T18:32:24.103312Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\api")}
+2025-10-20T18:32:24.103346Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/api"), path: AnchoredSystemPathBuf("packages\\api") }}))
+2025-10-20T18:32:24.103470Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T18:33:21.496495Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\fhir-adapter\\src\\fhir-bundle.ts")}
+2025-10-20T18:33:21.499101Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/fhir-adapter"), path: AnchoredSystemPathBuf("packages\\fhir-adapter") }}))
+2025-10-20T18:33:27.290668Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\fhir-adapter\\src\\fhir-client.ts")}
+2025-10-20T18:33:27.290718Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/fhir-adapter"), path: AnchoredSystemPathBuf("packages\\fhir-adapter") }}))
+2025-10-20T18:33:39.519367Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\fhir-adapter\\src\\fhir-search.ts")}
+2025-10-20T18:33:39.519434Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/fhir-adapter"), path: AnchoredSystemPathBuf("packages\\fhir-adapter") }}))
+2025-10-20T18:33:53.897306Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\fhir-adapter\\src\\fhir-bundle.ts")}
+2025-10-20T18:33:53.897416Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/fhir-adapter"), path: AnchoredSystemPathBuf("packages\\fhir-adapter") }}))
+2025-10-20T18:33:58.904176Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\fhir-adapter\\src\\fhir-bundle.ts")}
+2025-10-20T18:33:58.904227Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/fhir-adapter"), path: AnchoredSystemPathBuf("packages\\fhir-adapter") }}))
+2025-10-20T18:33:58.996308Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\fhir-adapter\\src\\fhir-bundle.ts")}
+2025-10-20T18:33:58.996328Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/fhir-adapter"), path: AnchoredSystemPathBuf("packages\\fhir-adapter") }}))
+2025-10-20T18:33:58.996364Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T18:34:05.453299Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\fhir-adapter\\src\\fhir-bundle.ts")}
+2025-10-20T18:34:05.453350Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/fhir-adapter"), path: AnchoredSystemPathBuf("packages\\fhir-adapter") }}))
+2025-10-20T18:34:10.889052Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies\\7.cookie")}
+2025-10-20T18:34:10.889117Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T18:34:10.999536Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies")}
+2025-10-20T18:34:10.999651Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T18:34:11.091290Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies"), AnchoredSystemPathBuf(".turbo\\cookies\\10.cookie"), AnchoredSystemPathBuf(".turbo\\cookies\\11.cookie"), AnchoredSystemPathBuf(".turbo\\cookies\\8.cookie"), AnchoredSystemPathBuf(".turbo\\cookies\\9.cookie")}
+2025-10-20T18:34:11.091328Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T18:34:11.190863Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies\\12.cookie"), AnchoredSystemPathBuf(".turbo\\cookies")}
+2025-10-20T18:34:11.191105Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T18:34:20.910650Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\api")}
+2025-10-20T18:34:20.910711Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/api"), path: AnchoredSystemPathBuf("packages\\api") }}))
+2025-10-20T18:34:20.967067Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T18:34:38.188324Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\api")}
+2025-10-20T18:34:38.188373Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/api"), path: AnchoredSystemPathBuf("packages\\api") }}))
+2025-10-20T18:34:38.314654Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T18:35:56.301533Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies")}
+2025-10-20T18:35:56.301569Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T18:36:07.289689Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\fhir-adapter\\src\\fhir-client.ts")}
+2025-10-20T18:36:07.289712Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/fhir-adapter"), path: AnchoredSystemPathBuf("packages\\fhir-adapter") }}))
+2025-10-20T18:36:10.600095Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\fhir-adapter\\src\\fhir-client.ts")}
+2025-10-20T18:36:10.600138Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/fhir-adapter"), path: AnchoredSystemPathBuf("packages\\fhir-adapter") }}))
+2025-10-20T18:36:11.194357Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T18:36:11.194548Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T18:36:13.795133Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T18:36:13.795159Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T18:36:16.188136Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\fhir-adapter\\src\\fhir-client.ts")}
+2025-10-20T18:36:16.188165Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/fhir-adapter"), path: AnchoredSystemPathBuf("packages\\fhir-adapter") }}))
+2025-10-20T18:36:21.001891Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\fhir-adapter\\src\\fhir-client.ts")}
+2025-10-20T18:36:21.002057Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/fhir-adapter"), path: AnchoredSystemPathBuf("packages\\fhir-adapter") }}))
+2025-10-20T18:36:23.788382Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\fhir-adapter\\src\\fhir-client.ts")}
+2025-10-20T18:36:23.788416Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/fhir-adapter"), path: AnchoredSystemPathBuf("packages\\fhir-adapter") }}))
+2025-10-20T18:36:28.588834Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\fhir-adapter\\src\\fhir-client.ts")}
+2025-10-20T18:36:28.588865Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/fhir-adapter"), path: AnchoredSystemPathBuf("packages\\fhir-adapter") }}))
+2025-10-20T18:36:31.992846Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\fhir-adapter\\src\\fhir-client.ts")}
+2025-10-20T18:36:31.992867Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/fhir-adapter"), path: AnchoredSystemPathBuf("packages\\fhir-adapter") }}))
+2025-10-20T18:36:38.100820Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\fhir-adapter\\src\\fhir-client.ts")}
+2025-10-20T18:36:38.100853Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/fhir-adapter"), path: AnchoredSystemPathBuf("packages\\fhir-adapter") }}))
+2025-10-20T18:36:40.991952Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\fhir-adapter\\src\\fhir-client.ts")}
+2025-10-20T18:36:40.991979Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/fhir-adapter"), path: AnchoredSystemPathBuf("packages\\fhir-adapter") }}))
+2025-10-20T18:36:53.493134Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies\\13.cookie")}
+2025-10-20T18:36:53.493818Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T18:36:53.796485Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies\\15.cookie"), AnchoredSystemPathBuf(".turbo\\cookies"), AnchoredSystemPathBuf(".turbo\\cookies\\14.cookie")}
+2025-10-20T18:36:53.796552Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T18:36:53.898113Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies"), AnchoredSystemPathBuf(".turbo\\cookies\\16.cookie"), AnchoredSystemPathBuf(".turbo\\cookies\\17.cookie")}
+2025-10-20T18:36:53.898163Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T18:37:02.910641Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\api")}
+2025-10-20T18:37:02.910895Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/api"), path: AnchoredSystemPathBuf("packages\\api") }}))
+2025-10-20T18:37:02.944483Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T18:37:19.788713Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\api")}
+2025-10-20T18:37:19.788852Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/api"), path: AnchoredSystemPathBuf("packages\\api") }}))
+2025-10-20T18:37:19.830114Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T18:37:35.895025Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\fhir-adapter\\src\\fhir-client.ts")}
+2025-10-20T18:37:35.895072Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/fhir-adapter"), path: AnchoredSystemPathBuf("packages\\fhir-adapter") }}))
+2025-10-20T18:37:40.491267Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\fhir-adapter\\src\\fhir-client.ts")}
+2025-10-20T18:37:40.491303Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/fhir-adapter"), path: AnchoredSystemPathBuf("packages\\fhir-adapter") }}))
+2025-10-20T18:37:47.397469Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\fhir-adapter\\src\\fhir-search.ts")}
+2025-10-20T18:37:47.397496Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/fhir-adapter"), path: AnchoredSystemPathBuf("packages\\fhir-adapter") }}))
+2025-10-20T18:37:53.391374Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies\\18.cookie")}
+2025-10-20T18:37:53.391402Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T18:37:53.590768Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies")}
+2025-10-20T18:37:53.590797Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T18:37:53.706863Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies\\19.cookie"), AnchoredSystemPathBuf(".turbo\\cookies"), AnchoredSystemPathBuf(".turbo\\cookies\\22.cookie"), AnchoredSystemPathBuf(".turbo\\cookies\\21.cookie"), AnchoredSystemPathBuf(".turbo\\cookies\\20.cookie")}
+2025-10-20T18:37:53.706917Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T18:38:02.613305Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\api")}
+2025-10-20T18:38:02.613451Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/api"), path: AnchoredSystemPathBuf("packages\\api") }}))
+2025-10-20T18:38:02.647967Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T18:38:08.613106Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies"), AnchoredSystemPathBuf(".turbo\\cookies\\24.cookie"), AnchoredSystemPathBuf(".turbo\\cookies\\23.cookie"), AnchoredSystemPathBuf("apps\\clinic-node\\.turbo")}
+2025-10-20T18:38:08.613273Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }, WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T18:38:08.693864Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node")}
+2025-10-20T18:38:08.693908Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T18:38:08.693979Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T18:38:20.408467Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\api")}
+2025-10-20T18:38:20.408678Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/api"), path: AnchoredSystemPathBuf("packages\\api") }}))
+2025-10-20T18:38:20.435383Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T18:38:41.799462Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node\\src\\database\\database-manager.ts")}
+2025-10-20T18:38:41.799593Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T18:38:47.393995Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node\\src\\sync\\sync-manager.ts")}
+2025-10-20T18:38:47.394100Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T18:38:58.988266Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node\\src\\server.ts")}
+2025-10-20T18:38:58.988305Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T18:39:12.296649Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node\\src\\database\\database-manager.ts")}
+2025-10-20T18:39:12.296914Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T18:39:25.688140Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node\\src\\controllers\\medical-record-controller.ts")}
+2025-10-20T18:39:25.688311Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T18:39:28.900507Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node\\src\\controllers\\medical-record-controller.ts")}
+2025-10-20T18:39:28.900541Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T18:39:32.595584Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node\\src\\controllers\\medical-record-controller.ts")}
+2025-10-20T18:39:32.595627Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T18:39:42.192624Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node\\src\\controllers\\medical-record-controller.ts")}
+2025-10-20T18:39:42.192678Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T18:39:45.697113Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node\\src\\controllers\\medical-record-controller.ts")}
+2025-10-20T18:39:45.697152Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T18:39:51.507338Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node\\src\\database\\database-manager.ts")}
+2025-10-20T18:39:51.507366Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T18:40:03.101255Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node\\src\\database\\database-manager.ts")}
+2025-10-20T18:40:03.101278Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T18:40:16.492904Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node\\src\\database\\database-manager.ts")}
+2025-10-20T18:40:16.492940Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T18:40:33.695794Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node\\src\\sync\\sync-manager.ts")}
+2025-10-20T18:40:33.695828Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T18:40:37.098106Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node\\src\\sync\\sync-manager.ts")}
+2025-10-20T18:40:37.098156Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T18:40:47.304035Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node\\src\\sync\\sync-manager.ts")}
+2025-10-20T18:40:47.304235Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T18:40:53.989336Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node\\src\\sync\\sync-manager.ts")}
+2025-10-20T18:40:53.989527Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T18:40:54.097324Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node\\src\\sync\\sync-manager.ts")}
+2025-10-20T18:40:54.097346Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T18:40:54.097397Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T18:41:00.206270Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies\\25.cookie")}
+2025-10-20T18:41:00.206375Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T18:41:00.393612Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies")}
+2025-10-20T18:41:00.393692Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T18:41:00.539623Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies\\26.cookie"), AnchoredSystemPathBuf(".turbo\\cookies\\27.cookie"), AnchoredSystemPathBuf(".turbo\\cookies")}
+2025-10-20T18:41:00.539678Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T18:41:00.750742Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies"), AnchoredSystemPathBuf(".turbo\\cookies\\28.cookie"), AnchoredSystemPathBuf(".turbo\\cookies\\29.cookie")}
+2025-10-20T18:41:00.750800Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T18:41:00.991205Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies\\31.cookie"), AnchoredSystemPathBuf(".turbo\\cookies"), AnchoredSystemPathBuf(".turbo\\cookies\\30.cookie")}
+2025-10-20T18:41:00.991259Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T18:41:11.795838Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\api")}
+2025-10-20T18:41:11.796324Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/api"), path: AnchoredSystemPathBuf("packages\\api") }}))
+2025-10-20T18:41:11.799904Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T18:41:19.301043Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T18:41:19.301248Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T18:41:22.200412Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T18:41:22.200503Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T18:41:22.300997Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T18:41:22.301030Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T18:41:31.089471Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\api")}
+2025-10-20T18:41:31.089511Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/api"), path: AnchoredSystemPathBuf("packages\\api") }}))
+2025-10-20T18:41:31.187828Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T18:41:49.688391Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node\\src\\controllers\\medical-record-controller.ts")}
+2025-10-20T18:41:49.688416Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T18:41:57.090501Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node\\src\\controllers\\medical-record-controller.ts")}
+2025-10-20T18:41:57.090523Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T18:42:06.490622Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node\\src\\controllers\\medical-record-controller.ts")}
+2025-10-20T18:42:06.490659Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T18:42:06.597433Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node\\src\\controllers\\medical-record-controller.ts")}
+2025-10-20T18:42:06.597567Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T18:42:06.597627Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T18:42:22.491746Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node\\src\\database\\database-manager.ts")}
+2025-10-20T18:42:22.491788Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T18:42:27.191386Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node\\src\\database\\database-manager.ts")}
+2025-10-20T18:42:27.191407Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T18:42:32.702015Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies\\32.cookie")}
+2025-10-20T18:42:32.702160Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T18:42:32.898940Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies")}
+2025-10-20T18:42:32.898984Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T18:42:32.988298Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies\\36.cookie"), AnchoredSystemPathBuf(".turbo\\cookies\\33.cookie"), AnchoredSystemPathBuf(".turbo\\cookies\\34.cookie"), AnchoredSystemPathBuf(".turbo\\cookies"), AnchoredSystemPathBuf(".turbo\\cookies\\35.cookie"), AnchoredSystemPathBuf(".turbo\\cookies\\37.cookie")}
+2025-10-20T18:42:32.988329Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T18:42:41.600825Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\api")}
+2025-10-20T18:42:41.600883Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/api"), path: AnchoredSystemPathBuf("packages\\api") }}))
+2025-10-20T18:42:41.601105Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T18:42:47.294611Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies"), AnchoredSystemPathBuf(".turbo\\cookies\\38.cookie")}
+2025-10-20T18:42:47.294706Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T18:42:59.092780Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\api")}
+2025-10-20T18:42:59.092850Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/api"), path: AnchoredSystemPathBuf("packages\\api") }}))
+2025-10-20T18:42:59.181928Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T18:43:25.890208Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(""), AnchoredSystemPathBuf("_tmp_7192_930b5e1b43c839f8306823cb4c526372")}
+2025-10-20T18:43:25.890231Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T18:44:15.499179Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web-frontend\\node_modules")}
+2025-10-20T18:44:15.499239Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/web-frontend"), path: AnchoredSystemPathBuf("apps\\web-frontend") }}))
+2025-10-20T18:44:15.499302Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T18:44:15.716441Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node\\node_modules"), AnchoredSystemPathBuf("apps\\web-frontend\\node_modules")}
+2025-10-20T18:44:15.716536Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/web-frontend"), path: AnchoredSystemPathBuf("apps\\web-frontend") }, WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T18:44:15.913953Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T18:44:15.948622Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T18:44:16.000731Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node\\node_modules"), AnchoredSystemPathBuf("packages\\fhir-adapter\\node_modules"), AnchoredSystemPathBuf("packages\\db\\node_modules"), AnchoredSystemPathBuf("packages\\smart-contracts\\node_modules"), AnchoredSystemPathBuf("packages\\api\\node_modules"), AnchoredSystemPathBuf("apps\\web-frontend\\node_modules")}
+2025-10-20T18:44:16.000955Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/web-frontend"), path: AnchoredSystemPathBuf("apps\\web-frontend") }, WorkspacePackage { name: Other("@medimantra/smart-contracts"), path: AnchoredSystemPathBuf("packages\\smart-contracts") }, WorkspacePackage { name: Other("@medimantra/api"), path: AnchoredSystemPathBuf("packages\\api") }, WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }, WorkspacePackage { name: Other("@medimantra/fhir-adapter"), path: AnchoredSystemPathBuf("packages\\fhir-adapter") }, WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T18:44:16.014593Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T18:44:16.038818Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T18:44:16.038906Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T18:44:16.038963Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T18:44:16.039081Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T18:44:16.040173Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\api\\node_modules"), AnchoredSystemPathBuf("packages\\smart-contracts\\node_modules"), AnchoredSystemPathBuf("node_modules")}
+2025-10-20T18:44:16.040247Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/smart-contracts"), path: AnchoredSystemPathBuf("packages\\smart-contracts") }, WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }, WorkspacePackage { name: Other("@medimantra/api"), path: AnchoredSystemPathBuf("packages\\api") }}))
+2025-10-20T18:44:16.040333Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T18:44:16.040451Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T18:44:18.114291Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("pnpm-lock.yaml.1672255163"), AnchoredSystemPathBuf("pnpm-lock.yaml"), AnchoredSystemPathBuf("node_modules"), AnchoredSystemPathBuf("")}
+2025-10-20T18:44:18.114329Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T18:44:19.090624Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web-frontend\\package.json"), AnchoredSystemPathBuf("apps\\web-frontend\\package.json.3743309482"), AnchoredSystemPathBuf("apps\\web-frontend")}
+2025-10-20T18:44:19.090714Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/web-frontend"), path: AnchoredSystemPathBuf("apps\\web-frontend") }}))
+2025-10-20T18:46:27.202184Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T18:46:27.202253Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T18:46:34.199677Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T18:46:34.199731Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T18:46:34.295063Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T18:46:34.295135Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T18:51:35.039903Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T18:51:35.039949Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T18:51:35.205426Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T18:51:35.205549Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T18:51:37.990459Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T18:51:37.990515Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T18:56:43.006369Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T18:56:43.006988Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T18:56:43.408555Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T18:56:43.408651Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T18:56:47.202582Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T18:56:47.203027Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T18:56:47.406410Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T18:56:47.406509Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T19:01:50.988919Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T19:01:50.988949Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T19:01:51.099125Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T19:01:51.099309Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T19:01:52.910277Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T19:01:52.910326Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T19:01:53.002081Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T19:01:53.002130Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T19:02:04.805915Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node\\src\\sync\\sync-manager.ts"), AnchoredSystemPathBuf("packages\\fhir-adapter\\src\\fhir-bundle.ts"), AnchoredSystemPathBuf("packages\\fhir-adapter\\src\\fhir-search.ts"), AnchoredSystemPathBuf("packages\\fhir-adapter\\src\\fhir-client.ts"), AnchoredSystemPathBuf("apps\\clinic-node\\src\\server.ts"), AnchoredSystemPathBuf("apps\\clinic-node\\src\\database\\database-manager.ts")}
+2025-10-20T19:02:04.805958Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }, WorkspacePackage { name: Other("@medimantra/fhir-adapter"), path: AnchoredSystemPathBuf("packages\\fhir-adapter") }}))
+2025-10-20T19:02:04.827297Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T19:02:04.827389Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T19:02:04.894888Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node\\src\\controllers\\medical-record-controller.ts")}
+2025-10-20T19:02:04.894927Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T19:02:04.958893Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T19:02:24.190028Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("_tmp_4812_1d287613cc36556b3aaef2d9df251f00"), AnchoredSystemPathBuf("")}
+2025-10-20T19:02:24.190059Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T19:02:33.616135Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web-frontend\\node_modules")}
+2025-10-20T19:02:33.616237Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/web-frontend"), path: AnchoredSystemPathBuf("apps\\web-frontend") }}))
+2025-10-20T19:02:33.742952Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T19:02:33.743633Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\api\\node_modules"), AnchoredSystemPathBuf("packages\\smart-contracts\\node_modules"), AnchoredSystemPathBuf("apps\\clinic-node\\node_modules"), AnchoredSystemPathBuf("packages\\fhir-adapter\\node_modules"), AnchoredSystemPathBuf("packages\\db\\node_modules")}
+2025-10-20T19:02:33.743667Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/smart-contracts"), path: AnchoredSystemPathBuf("packages\\smart-contracts") }, WorkspacePackage { name: Other("@medimantra/fhir-adapter"), path: AnchoredSystemPathBuf("packages\\fhir-adapter") }, WorkspacePackage { name: Other("@medimantra/api"), path: AnchoredSystemPathBuf("packages\\api") }, WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }, WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T19:02:33.760348Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T19:02:33.795096Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T19:02:33.808656Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T19:02:33.823724Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T19:02:33.824461Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T19:02:33.901191Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("node_modules")}
+2025-10-20T19:02:33.901226Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T19:03:45.803245Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("node_modules")}
+2025-10-20T19:03:45.803283Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T19:03:57.892972Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies\\39.cookie")}
+2025-10-20T19:03:57.892999Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T19:03:58.093864Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies")}
+2025-10-20T19:03:58.093943Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T19:04:09.390695Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\db\\index.js"), AnchoredSystemPathBuf("packages\\db\\index.js.map")}
+2025-10-20T19:04:09.390746Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }}))
+2025-10-20T19:04:09.390803Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T19:04:09.625260Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\db\\index.d.ts"), AnchoredSystemPathBuf("packages\\db\\index.d.ts.map")}
+2025-10-20T19:04:09.625297Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }}))
+2025-10-20T19:04:09.625386Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T19:04:09.797995Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\db\\seed.js.map")}
+2025-10-20T19:04:09.798032Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }}))
+2025-10-20T19:04:10.071305Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T19:04:10.071783Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\db\\seed.d.ts"), AnchoredSystemPathBuf("packages\\db\\seed.js"), AnchoredSystemPathBuf("packages\\db\\seed.js.map"), AnchoredSystemPathBuf("packages\\db\\seed.d.ts.map")}
+2025-10-20T19:04:10.071807Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }}))
+2025-10-20T19:04:10.072213Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T19:06:25.195020Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web-frontend\\tailwind.config.js")}
+2025-10-20T19:06:25.195290Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/web-frontend"), path: AnchoredSystemPathBuf("apps\\web-frontend") }}))
+2025-10-20T19:06:51.409474Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T19:06:51.409522Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T19:06:55.287757Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T19:06:55.287802Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T19:06:55.389094Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T19:06:55.389158Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T19:07:10.000784Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies\\40.cookie")}
+2025-10-20T19:07:10.000823Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T19:07:10.096945Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies")}
+2025-10-20T19:07:10.097067Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T19:07:23.500895Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\db\\index.js.map"), AnchoredSystemPathBuf("packages\\db\\index.js")}
+2025-10-20T19:07:23.500945Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }}))
+2025-10-20T19:07:23.503803Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T19:07:23.996485Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\db\\index.d.ts"), AnchoredSystemPathBuf("packages\\db\\index.d.ts.map")}
+2025-10-20T19:07:23.996540Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }}))
+2025-10-20T19:07:24.004057Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T19:07:24.201743Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\db\\seed.js.map"), AnchoredSystemPathBuf("packages\\db\\seed.js")}
+2025-10-20T19:07:24.201775Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }}))
+2025-10-20T19:07:24.391929Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T19:07:24.392237Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\db\\seed.d.ts.map"), AnchoredSystemPathBuf("packages\\db\\seed.d.ts")}
+2025-10-20T19:07:24.392253Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }}))
+2025-10-20T19:07:24.392326Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T19:10:04.488270Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("_tmp_11108_c482adf94873c76658a6bf682ce03837")}
+2025-10-20T19:10:04.488329Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T19:10:04.599189Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("")}
+2025-10-20T19:10:04.614772Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({}))
+2025-10-20T19:10:26.631479Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("node_modules")}
+2025-10-20T19:10:26.631517Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T19:10:31.201648Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("node_modules"), AnchoredSystemPathBuf("packages\\fhir-adapter\\node_modules"), AnchoredSystemPathBuf("apps\\clinic-node\\node_modules")}
+2025-10-20T19:10:31.201722Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }, WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }, WorkspacePackage { name: Other("@medimantra/fhir-adapter"), path: AnchoredSystemPathBuf("packages\\fhir-adapter") }}))
+2025-10-20T19:10:31.314660Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T19:10:31.314789Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T19:10:31.315959Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node\\node_modules"), AnchoredSystemPathBuf("packages\\smart-contracts\\node_modules"), AnchoredSystemPathBuf("packages\\db\\node_modules"), AnchoredSystemPathBuf("packages\\api\\node_modules"), AnchoredSystemPathBuf("apps\\web-frontend\\node_modules")}
+2025-10-20T19:10:31.315990Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/api"), path: AnchoredSystemPathBuf("packages\\api") }, WorkspacePackage { name: Other("@medimantra/web-frontend"), path: AnchoredSystemPathBuf("apps\\web-frontend") }, WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }, WorkspacePackage { name: Other("@medimantra/smart-contracts"), path: AnchoredSystemPathBuf("packages\\smart-contracts") }, WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T19:10:31.349660Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T19:10:31.349851Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T19:10:31.349913Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T19:10:31.349939Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T19:10:31.349979Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T19:11:40.814902Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(""), AnchoredSystemPathBuf("_tmp_3404_906c1d27ac4485c87744c722a6d8b285")}
+2025-10-20T19:11:40.814939Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T19:11:55.489136Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("node_modules")}
+2025-10-20T19:11:55.489188Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T19:11:56.496480Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("node_modules")}
+2025-10-20T19:11:56.496539Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T19:11:59.429186Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T19:11:59.429487Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T19:11:59.988403Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\smart-contracts\\node_modules"), AnchoredSystemPathBuf("packages\\fhir-adapter\\node_modules"), AnchoredSystemPathBuf("apps\\clinic-node\\node_modules"), AnchoredSystemPathBuf("apps\\web-frontend\\node_modules"), AnchoredSystemPathBuf("packages\\api\\node_modules"), AnchoredSystemPathBuf("packages\\db\\node_modules")}
+2025-10-20T19:11:59.988437Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }, WorkspacePackage { name: Other("@medimantra/fhir-adapter"), path: AnchoredSystemPathBuf("packages\\fhir-adapter") }, WorkspacePackage { name: Other("@medimantra/web-frontend"), path: AnchoredSystemPathBuf("apps\\web-frontend") }, WorkspacePackage { name: Other("@medimantra/smart-contracts"), path: AnchoredSystemPathBuf("packages\\smart-contracts") }, WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }, WorkspacePackage { name: Other("@medimantra/api"), path: AnchoredSystemPathBuf("packages\\api") }}))
+2025-10-20T19:11:59.989287Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T19:12:00.027065Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T19:12:00.027147Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T19:12:00.034062Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T19:12:00.034147Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T19:12:00.034260Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T19:12:00.092399Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\db\\node_modules"), AnchoredSystemPathBuf("packages\\api\\node_modules"), AnchoredSystemPathBuf("packages\\smart-contracts\\node_modules"), AnchoredSystemPathBuf("packages\\fhir-adapter\\node_modules")}
+2025-10-20T19:12:00.092426Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/fhir-adapter"), path: AnchoredSystemPathBuf("packages\\fhir-adapter") }, WorkspacePackage { name: Other("@medimantra/smart-contracts"), path: AnchoredSystemPathBuf("packages\\smart-contracts") }, WorkspacePackage { name: Other("@medimantra/api"), path: AnchoredSystemPathBuf("packages\\api") }, WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }}))
+2025-10-20T19:12:00.092489Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T19:12:00.092518Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T19:12:00.092647Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T19:12:00.092708Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T19:12:00.192450Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("node_modules")}
+2025-10-20T19:12:00.192489Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T19:12:01.519532Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T19:12:01.519568Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T19:12:01.600605Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T19:12:01.600692Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T19:12:05.898313Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T19:12:05.898388Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T19:12:06.106616Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T19:12:06.106669Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T19:13:14.102137Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("node_modules")}
+2025-10-20T19:13:14.102177Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T19:14:48.595152Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node\\logs")}
+2025-10-20T19:14:48.595233Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T19:14:48.613475Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T19:14:48.688015Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node"), AnchoredSystemPathBuf("apps\\clinic-node\\data"), AnchoredSystemPathBuf("apps\\clinic-node\\logs")}
+2025-10-20T19:14:48.688083Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T19:14:48.725004Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T19:14:48.797429Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node")}
+2025-10-20T19:14:48.797470Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T19:14:48.797547Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T19:14:49.904012Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node\\data\\clinic-node.db-wal"), AnchoredSystemPathBuf("apps\\clinic-node\\data"), AnchoredSystemPathBuf("apps\\clinic-node\\data\\clinic-node.db-journal"), AnchoredSystemPathBuf("apps\\clinic-node\\data\\clinic-node.db-shm")}
+2025-10-20T19:14:49.904051Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T19:14:49.996477Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node\\data\\clinic-node.db-wal")}
+2025-10-20T19:14:49.996535Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T19:14:49.996627Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T19:17:07.293063Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T19:17:07.293117Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T19:17:09.199614Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T19:17:09.199657Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T19:22:09.599479Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\api")}
+2025-10-20T19:22:09.599509Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/api"), path: AnchoredSystemPathBuf("packages\\api") }}))
+2025-10-20T19:22:09.600074Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T19:22:15.192367Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T19:22:15.192415Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T19:22:15.298486Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T19:22:15.298553Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T19:22:16.198608Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\api")}
+2025-10-20T19:22:16.198630Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/api"), path: AnchoredSystemPathBuf("packages\\api") }}))
+2025-10-20T19:22:16.198793Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T19:22:17.191060Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T19:22:17.191105Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T19:22:17.300005Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T19:22:17.300036Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T19:23:36.700358Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\api\\src\\ai\\ai.controller.ts")}
+2025-10-20T19:23:36.700404Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/api"), path: AnchoredSystemPathBuf("packages\\api") }}))
+2025-10-20T19:23:49.100799Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\api\\src\\ai\\ai.controller.ts")}
+2025-10-20T19:23:49.100839Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/api"), path: AnchoredSystemPathBuf("packages\\api") }}))
+2025-10-20T19:23:56.887219Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\api\\src\\appointments\\appointments.controller.ts")}
+2025-10-20T19:23:56.887252Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/api"), path: AnchoredSystemPathBuf("packages\\api") }}))
+2025-10-20T19:24:01.102862Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\api\\src\\appointments\\appointments.controller.ts")}
+2025-10-20T19:24:01.102902Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/api"), path: AnchoredSystemPathBuf("packages\\api") }}))
+2025-10-20T19:24:17.919911Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\api\\src\\appointments\\appointments.service.ts")}
+2025-10-20T19:24:17.920038Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/api"), path: AnchoredSystemPathBuf("packages\\api") }}))
+2025-10-20T19:24:25.442658Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\api\\src\\appointments\\appointments.service.ts")}
+2025-10-20T19:24:25.442885Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/api"), path: AnchoredSystemPathBuf("packages\\api") }}))
+2025-10-20T19:24:58.691486Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\api")}
+2025-10-20T19:24:58.691539Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/api"), path: AnchoredSystemPathBuf("packages\\api") }}))
+2025-10-20T19:24:58.691764Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T19:25:25.789815Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("fix-types.js"), AnchoredSystemPathBuf("")}
+2025-10-20T19:25:25.789876Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T19:25:26.124981Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("fix-types.js")}
+2025-10-20T19:25:26.125022Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T19:26:06.001530Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\api\\src\\auth\\auth.service.ts"), AnchoredSystemPathBuf("packages\\api\\src\\audit\\audit.service.ts"), AnchoredSystemPathBuf("packages\\api\\src\\auth\\strategies\\jwt.strategy.ts"), AnchoredSystemPathBuf("packages\\api\\src\\audit\\audit.controller.ts")}
+2025-10-20T19:26:06.001600Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/api"), path: AnchoredSystemPathBuf("packages\\api") }}))
+2025-10-20T19:26:06.712101Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\api\\src\\doctors\\doctors.controller.ts"), AnchoredSystemPathBuf("packages\\api\\src\\doctors\\doctors.service.ts"), AnchoredSystemPathBuf("packages\\api\\src\\medical-records\\medical-records.service.ts"), AnchoredSystemPathBuf("packages\\api\\src\\users\\users.controller.ts"), AnchoredSystemPathBuf("packages\\api\\src\\patients\\patients.service.ts"), AnchoredSystemPathBuf("packages\\api\\src\\patients\\patients.controller.ts"), AnchoredSystemPathBuf("packages\\api\\src\\insurance\\insurance.service.ts"), AnchoredSystemPathBuf("packages\\api\\src\\insurance\\insurance.controller.ts"), AnchoredSystemPathBuf("packages\\api\\src\\users\\users.service.ts"), AnchoredSystemPathBuf("packages\\api\\src\\medical-records\\medical-records.controller.ts")}
+2025-10-20T19:26:06.712504Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/api"), path: AnchoredSystemPathBuf("packages\\api") }}))
+2025-10-20T19:26:06.712640Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T19:26:10.299547Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\api")}
+2025-10-20T19:26:10.299601Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/api"), path: AnchoredSystemPathBuf("packages\\api") }}))
+2025-10-20T19:26:10.836401Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T19:26:20.393230Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("fix-types.js")}
+2025-10-20T19:26:20.393267Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T19:26:21.392961Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("")}
+2025-10-20T19:26:21.392987Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({}))
+2025-10-20T19:27:23.187933Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T19:27:23.187983Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T19:27:26.498605Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T19:27:26.498649Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T19:27:29.302644Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\api\\src\\appointments\\appointments.controller.ts"), AnchoredSystemPathBuf("packages\\api\\src\\appointments\\appointments.service.ts"), AnchoredSystemPathBuf("packages\\api\\src\\ai\\ai.controller.ts")}
+2025-10-20T19:27:29.302927Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/api"), path: AnchoredSystemPathBuf("packages\\api") }}))
+2025-10-20T19:27:29.340017Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T19:31:00.701140Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".github\\workflows\\ci.yml")}
+2025-10-20T19:31:00.701239Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T19:32:14.606163Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node\\data\\clinic-node.db-wal")}
+2025-10-20T19:32:14.607175Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T19:32:14.651441Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T20:49:46.992847Z  WARN daemon_server: turborepo_lib::commands::daemon: daemon already running
+2025-10-20T20:49:47.151875Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies\\1.cookie"), AnchoredSystemPathBuf(".turbo\\cookies"), AnchoredSystemPathBuf(".turbo\\cookies\\.turbo-cookie")}
+2025-10-20T20:49:47.153552Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T20:49:47.553084Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T20:49:47.553120Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T20:50:02.767920Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\db\\index.js.map")}
+2025-10-20T20:50:02.767961Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }}))
+2025-10-20T20:50:02.903228Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\db\\index.js"), AnchoredSystemPathBuf("packages\\db\\index.js.map")}
+2025-10-20T20:50:02.903261Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }}))
+2025-10-20T20:50:02.903333Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T20:50:02.950793Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\db\\index.d.ts.map"), AnchoredSystemPathBuf("packages\\db\\index.d.ts")}
+2025-10-20T20:50:02.950824Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }}))
+2025-10-20T20:50:03.192809Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T20:50:03.193291Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\db\\seed.js"), AnchoredSystemPathBuf("packages\\db\\seed.js.map"), AnchoredSystemPathBuf("packages\\db\\seed.d.ts.map"), AnchoredSystemPathBuf("packages\\db\\seed.d.ts")}
+2025-10-20T20:50:03.193307Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }}))
+2025-10-20T20:50:03.193350Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T20:50:28.778573Z  WARN daemon_server: turborepo_lib::commands::daemon: daemon already running
+2025-10-20T20:50:28.953638Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies"), AnchoredSystemPathBuf(".turbo\\cookies\\.turbo-cookie"), AnchoredSystemPathBuf(".turbo\\cookies\\1.cookie"), AnchoredSystemPathBuf(".turbo")}
+2025-10-20T20:50:28.953704Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T20:50:30.047186Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T20:50:30.047217Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T20:50:56.954444Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies"), AnchoredSystemPathBuf(".turbo\\cookies\\.turbo-cookie"), AnchoredSystemPathBuf(".turbo\\cookies\\1.cookie")}
+2025-10-20T20:50:56.954506Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T20:50:56.955158Z  WARN daemon_server: turborepo_lib::commands::daemon: daemon already running
+2025-10-20T20:50:57.058993Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies"), AnchoredSystemPathBuf(".turbo")}
+2025-10-20T20:50:57.059106Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T20:50:57.541354Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T20:50:57.541657Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T20:51:52.341350Z  WARN daemon_server: turborepo_lib::commands::daemon: daemon already running
+2025-10-20T20:51:52.353386Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies\\.turbo-cookie"), AnchoredSystemPathBuf(".turbo\\cookies\\1.cookie"), AnchoredSystemPathBuf(".turbo\\cookies")}
+2025-10-20T20:51:52.354044Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T20:51:52.480103Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies")}
+2025-10-20T20:51:52.480152Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T20:51:53.455300Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo")}
+2025-10-20T20:51:53.455325Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T20:51:53.553270Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T20:51:53.553310Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T20:52:05.759428Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\db\\index.js.map"), AnchoredSystemPathBuf("packages\\db\\index.js")}
+2025-10-20T20:52:05.759468Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }}))
+2025-10-20T20:52:05.957776Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\db\\index.d.ts"), AnchoredSystemPathBuf("packages\\db\\index.d.ts.map")}
+2025-10-20T20:52:05.957816Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }}))
+2025-10-20T20:52:06.075114Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T20:52:06.155448Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\db\\seed.d.ts"), AnchoredSystemPathBuf("packages\\db\\seed.d.ts.map"), AnchoredSystemPathBuf("packages\\db\\seed.js"), AnchoredSystemPathBuf("packages\\db\\seed.js.map")}
+2025-10-20T20:52:06.155482Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }}))
+2025-10-20T20:52:06.212338Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T20:53:21.472882Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node\\data\\clinic-node.db-shm"), AnchoredSystemPathBuf("apps\\clinic-node\\data\\clinic-node.db-wal"), AnchoredSystemPathBuf("apps\\clinic-node\\data")}
+2025-10-20T20:53:21.475411Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T20:53:39.055439Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T20:53:39.055474Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T20:53:41.959858Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T20:53:41.959964Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T20:53:42.065851Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T20:53:42.065945Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T20:56:26.583818Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web-frontend\\src\\lib\\api.ts")}
+2025-10-20T20:56:26.586899Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/web-frontend"), path: AnchoredSystemPathBuf("apps\\web-frontend") }}))
+2025-10-20T20:56:31.856124Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node\\src\\server.ts")}
+2025-10-20T20:56:31.856223Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T20:56:37.362927Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node\\src\\server.ts")}
+2025-10-20T20:56:37.362970Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T20:57:34.756782Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node\\data\\clinic-node.db-shm")}
+2025-10-20T20:57:34.756825Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T20:57:34.806263Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T20:58:28.854950Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T20:58:28.854998Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T20:58:31.254384Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T20:58:31.254533Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T20:59:05.472774Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\api\\src\\ai\\ai.controller.ts")}
+2025-10-20T20:59:05.472874Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/api"), path: AnchoredSystemPathBuf("packages\\api") }}))
+2025-10-20T20:59:07.658456Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\api\\src\\appointments\\appointments.service.ts")}
+2025-10-20T20:59:07.658489Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/api"), path: AnchoredSystemPathBuf("packages\\api") }}))
+2025-10-20T20:59:07.707687Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T20:59:08.158398Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\api\\src\\appointments\\appointments.controller.ts")}
+2025-10-20T20:59:08.158429Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/api"), path: AnchoredSystemPathBuf("packages\\api") }}))
+2025-10-20T20:59:08.341943Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T20:59:09.654597Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\api\\src\\appointments\\appointments.service.ts")}
+2025-10-20T20:59:09.654622Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/api"), path: AnchoredSystemPathBuf("packages\\api") }}))
+2025-10-20T20:59:09.654851Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T20:59:14.257041Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\api\\src\\appointments\\appointments.service.ts")}
+2025-10-20T20:59:14.257074Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/api"), path: AnchoredSystemPathBuf("packages\\api") }}))
+2025-10-20T20:59:14.257281Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T20:59:20.063308Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\api\\src\\ai\\ai.controller.ts")}
+2025-10-20T20:59:20.063540Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/api"), path: AnchoredSystemPathBuf("packages\\api") }}))
+2025-10-20T20:59:20.105624Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T20:59:24.856136Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\api\\src\\appointments\\appointments.controller.ts")}
+2025-10-20T20:59:24.856175Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/api"), path: AnchoredSystemPathBuf("packages\\api") }}))
+2025-10-20T20:59:24.856318Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T20:59:28.464193Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node\\src\\server.ts")}
+2025-10-20T20:59:28.465024Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T20:59:28.487184Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T20:59:33.053627Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node\\data\\clinic-node.db-wal"), AnchoredSystemPathBuf("apps\\clinic-node\\data\\clinic-node.db-shm")}
+2025-10-20T20:59:33.053663Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T20:59:33.163561Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node\\data")}
+2025-10-20T20:59:33.163604Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T20:59:33.163745Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T20:59:46.261332Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node\\src\\server.ts")}
+2025-10-20T20:59:46.261381Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T20:59:46.371867Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T21:00:05.059045Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node\\data\\clinic-node.db-wal"), AnchoredSystemPathBuf("apps\\clinic-node\\data\\clinic-node.db-shm"), AnchoredSystemPathBuf("apps\\clinic-node\\data")}
+2025-10-20T21:00:05.059174Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T21:00:28.760607Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies\\2.cookie")}
+2025-10-20T21:00:28.760637Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T21:00:28.852952Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies")}
+2025-10-20T21:00:28.852988Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T21:00:43.474297Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\db\\index.js.map"), AnchoredSystemPathBuf("packages\\db\\index.js")}
+2025-10-20T21:00:43.474349Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }}))
+2025-10-20T21:00:43.640100Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T21:00:43.753590Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\db\\index.d.ts.map"), AnchoredSystemPathBuf("packages\\db\\index.d.ts")}
+2025-10-20T21:00:43.753618Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }}))
+2025-10-20T21:00:43.785344Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T21:00:43.956322Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\db\\seed.d.ts.map"), AnchoredSystemPathBuf("packages\\db\\seed.d.ts"), AnchoredSystemPathBuf("packages\\db\\seed.js.map"), AnchoredSystemPathBuf("packages\\db\\seed.js")}
+2025-10-20T21:00:43.956370Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }}))
+2025-10-20T21:00:44.246364Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T21:03:19.262875Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T21:03:19.262909Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T21:03:19.393956Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T21:03:19.394016Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T21:03:22.564989Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T21:03:22.565053Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T21:03:22.863236Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T21:03:22.863286Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T21:03:37.053517Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node\\data\\clinic-node.db-wal"), AnchoredSystemPathBuf("apps\\clinic-node\\data"), AnchoredSystemPathBuf("apps\\clinic-node\\data\\clinic-node.db-shm")}
+2025-10-20T21:03:37.053614Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T21:29:02.708834Z  WARN daemon_server: turborepo_lib::commands::daemon: daemon already running
+2025-10-20T21:29:02.844385Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies\\.turbo-cookie"), AnchoredSystemPathBuf(".turbo\\cookies\\1.cookie"), AnchoredSystemPathBuf(".turbo\\cookies")}
+2025-10-20T21:29:02.844489Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T21:29:02.905580Z  WARN daemon_server: turborepo_lib::commands::daemon: daemon already running
+2025-10-20T21:29:02.932938Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo"), AnchoredSystemPathBuf(".turbo\\cookies")}
+2025-10-20T21:29:02.932972Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T21:29:03.337844Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T21:29:03.337966Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T21:29:03.539471Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T21:29:03.539534Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T21:29:15.841691Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\db\\index.js"), AnchoredSystemPathBuf("packages\\db\\index.js.map")}
+2025-10-20T21:29:15.841736Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }}))
+2025-10-20T21:29:16.397637Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\db\\seed.d.ts.map"), AnchoredSystemPathBuf("packages\\db\\seed.js"), AnchoredSystemPathBuf("packages\\db\\seed.js.map"), AnchoredSystemPathBuf("packages\\db\\index.d.ts"), AnchoredSystemPathBuf("packages\\db\\index.d.ts.map"), AnchoredSystemPathBuf("packages\\db\\seed.d.ts")}
+2025-10-20T21:29:16.397680Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }}))
+2025-10-20T21:29:16.397747Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T21:30:43.450001Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T21:30:43.451866Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T21:30:46.149426Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T21:30:46.149639Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T21:30:46.244677Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T21:30:46.244705Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T21:33:12.036701Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node\\data\\clinic-node.db-shm")}
+2025-10-20T21:33:12.036749Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T21:34:09.834146Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node\\data\\clinic-node.db-shm"), AnchoredSystemPathBuf("apps\\clinic-node\\data\\clinic-node.db-wal")}
+2025-10-20T21:34:09.834859Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T21:34:09.940410Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node\\data")}
+2025-10-20T21:34:09.940471Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T21:34:09.940539Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T21:34:43.440148Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies\\2.cookie")}
+2025-10-20T21:34:43.440172Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T21:34:43.541560Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies")}
+2025-10-20T21:34:43.541587Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T21:34:54.932159Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\db\\index.js.map"), AnchoredSystemPathBuf("packages\\db\\index.js")}
+2025-10-20T21:34:54.932215Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }}))
+2025-10-20T21:34:54.932375Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T21:34:55.034194Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\db\\index.d.ts"), AnchoredSystemPathBuf("packages\\db\\index.d.ts.map")}
+2025-10-20T21:34:55.034251Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }}))
+2025-10-20T21:34:55.054155Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T21:34:55.244423Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\db\\seed.js.map"), AnchoredSystemPathBuf("packages\\db\\seed.d.ts"), AnchoredSystemPathBuf("packages\\db\\seed.js"), AnchoredSystemPathBuf("packages\\db\\seed.d.ts.map")}
+2025-10-20T21:34:55.244458Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/db"), path: AnchoredSystemPathBuf("packages\\db") }}))
+2025-10-20T21:34:55.544262Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T21:35:33.041380Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T21:35:33.041411Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T21:35:35.044332Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T21:35:35.044348Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T21:37:51.232768Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node\\data\\clinic-node.db-wal")}
+2025-10-20T21:37:51.232962Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T21:37:51.479880Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node\\data"), AnchoredSystemPathBuf("apps\\clinic-node\\data\\clinic-node.db-shm")}
+2025-10-20T21:37:51.479924Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T21:37:51.480038Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T21:39:28.339144Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node\\data"), AnchoredSystemPathBuf("apps\\clinic-node\\data\\clinic-node.db-shm"), AnchoredSystemPathBuf("apps\\clinic-node\\data\\clinic-node.db-wal")}
+2025-10-20T21:39:28.339794Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T21:39:42.942195Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web-frontend\\next.config.js")}
+2025-10-20T21:39:42.942305Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/web-frontend"), path: AnchoredSystemPathBuf("apps\\web-frontend") }}))
+2025-10-20T21:40:14.450692Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node\\data"), AnchoredSystemPathBuf("apps\\clinic-node\\data\\clinic-node.db-wal"), AnchoredSystemPathBuf("apps\\clinic-node\\data\\clinic-node.db-shm")}
+2025-10-20T21:40:14.450786Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T21:40:23.042946Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T21:40:23.043035Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T21:40:23.140574Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T21:40:23.140611Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T21:40:25.340924Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T21:40:25.341153Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T21:40:25.440702Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T21:40:25.440746Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T21:43:37.443087Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T21:43:37.443500Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T21:43:37.738311Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T21:43:37.738340Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T21:45:13.042521Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T21:45:13.042571Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T21:45:13.138210Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T21:45:13.138279Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T21:45:14.641423Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T21:45:14.641456Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T21:45:14.743698Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T21:45:14.743804Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T21:45:22.137367Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node\\data"), AnchoredSystemPathBuf("apps\\clinic-node\\data\\clinic-node.db-wal"), AnchoredSystemPathBuf("apps\\clinic-node\\data\\clinic-node.db-shm")}
+2025-10-20T21:45:22.138002Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T21:45:52.146071Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node\\data\\clinic-node.db-shm"), AnchoredSystemPathBuf("apps\\clinic-node\\data"), AnchoredSystemPathBuf("apps\\clinic-node\\data\\clinic-node.db-wal")}
+2025-10-20T21:45:52.146204Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T21:48:24.847016Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node\\data\\clinic-node.db-shm"), AnchoredSystemPathBuf("apps\\clinic-node\\data"), AnchoredSystemPathBuf("apps\\clinic-node\\data\\clinic-node.db-wal")}
+2025-10-20T21:48:24.847097Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T21:48:58.140570Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\clinic-node\\data\\clinic-node.db-wal"), AnchoredSystemPathBuf("apps\\clinic-node\\data\\clinic-node.db-shm"), AnchoredSystemPathBuf("apps\\clinic-node\\data")}
+2025-10-20T21:48:58.140610Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/clinic-node"), path: AnchoredSystemPathBuf("apps\\clinic-node") }}))
+2025-10-20T21:50:03.049330Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T21:50:03.049389Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T21:50:03.139975Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T21:50:03.140029Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T21:50:05.135649Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\87669a012b3ff4bb-turbo.log.2025-10-20")}
+2025-10-20T21:50:05.135687Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2025-10-20T21:51:34.440181Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web-frontend\\src\\app\\dashboard")}
+2025-10-20T21:51:34.440256Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/web-frontend"), path: AnchoredSystemPathBuf("apps\\web-frontend") }}))
+2025-10-20T21:51:34.540643Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web-frontend\\src\\app"), AnchoredSystemPathBuf("apps\\web-frontend\\src\\app\\dashboard"), AnchoredSystemPathBuf("apps\\web-frontend\\src\\app\\dashboard\\page.tsx")}
+2025-10-20T21:51:34.540678Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/web-frontend"), path: AnchoredSystemPathBuf("apps\\web-frontend") }}))
+2025-10-20T21:51:34.540800Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2025-10-20T21:51:34.934628Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web-frontend\\src\\app\\dashboard\\page.tsx")}
+2025-10-20T21:51:34.934666Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/web-frontend"), path: AnchoredSystemPathBuf("apps\\web-frontend") }}))
+2025-10-20T21:51:46.244883Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web-frontend\\src\\contexts\\auth-context.tsx")}
+2025-10-20T21:51:46.244921Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/web-frontend"), path: AnchoredSystemPathBuf("apps\\web-frontend") }}))
+2025-10-20T21:51:50.544598Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web-frontend\\src\\contexts\\auth-context.tsx")}
+2025-10-20T21:51:50.544628Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/web-frontend"), path: AnchoredSystemPathBuf("apps\\web-frontend") }}))
+2025-10-20T21:51:50.678130Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web-frontend\\src\\contexts\\auth-context.tsx")}
+2025-10-20T21:51:50.678158Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@medimantra/web-frontend"), path: AnchoredSystemPathBuf("apps\\web-frontend") }}))
+2025-10-20T21:51:50.678238Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun

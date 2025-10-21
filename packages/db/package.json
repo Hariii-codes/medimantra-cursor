@@ -1,0 +1,31 @@
+{
+  "name": "@medimantra/db",
+  "version": "1.0.0",
+  "description": "Database schema and migrations for MediMantra",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "db:generate": "prisma generate",
+    "db:push": "prisma db push",
+    "db:migrate": "prisma migrate dev",
+    "db:seed": "tsx seed.ts",
+    "db:studio": "prisma studio",
+    "db:reset": "prisma migrate reset"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.17.1",
+    "bcryptjs": "^2.4.3",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "@types/uuid": "^9.0.7",
+    "prisma": "^6.17.1",
+    "tsx": "^4.6.0",
+    "typescript": "^5.2.2",
+    "@types/node": "^20.7.1"
+  }
+}
